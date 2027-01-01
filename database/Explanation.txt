@@ -1,0 +1,12 @@
+Query used in Calendr.js:
+- A 'deadlines' table is created if it doesn't exist in the given folder (Here, the folder
+is 'databse')
+
+- The primary key is 'id' and it is set to autoincrement based on the user
+
+- 'source' is used to check from where the deadline originated, and set to not null for
+it to be mandatorily filled and a source is set to 3 possible options for the source of
+the deadline to be defined
+
+- The remaining attributes are set to not null for them to be mandatorily filled, except
+for details, which is an optional field

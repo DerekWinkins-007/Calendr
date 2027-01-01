@@ -1,0 +1,49 @@
+We require a separate backend folder:
+- Different Environments: The frontend runs on the browser, while the backend runs on 
+a server or on the user's machine
+- Security: Secrets are stored here to ensure that they accidentaly don't get bundled 
+with the frontend and get displayed
+- Separate Dependencies: The frontend and backend have different dependencies, and 
+separating them makes it much easier to deploy
+
+npm init -y: (Node Package Manager Initialise --yes)
+Used to turn a regular folder into a Node.js Project by creating a package.json 
+file that acts as the project's manifest (Has the identities, dependencies and 
+scripts required for the project)
+
+npm install express sqlite3:
+express: Acts as a web server framework. Node.js is capable of handling web request on 
+it's own, but doing it manually is difficult. express fixes this by being simpler to write
+sqlite3: Allows Node.js to use JavaScript to be able to work with SQLite Database Files
+
+To create a index.js
+New-Item index.js
+
+Route: It specifies what the server is supposed to do when a request from the client 
+arrives at a particular URL path, using a specific HTTP request
+
+index.js:
+- We import 'express' to receive and handle web-requests using readable tools
+
+- The commented out section of code is middleware; code used in between the receiving the
+request from the client and returning the response from the server
+
+- The 'GET' route using 'app.get()' possesses a parameter for the URL and a callback
+function, that in turn has a request and response object. The URL is used to specify 
+the URL that received the request. The request object receives the request from the
+client and it's HTTP code. The response object is used to send a response from the 
+server to the client
+
+- The 'listen' function is used to make the port listen to a particular port number
+using a parameter. A print statement is made by using 'console.log()' to show that
+the server is indeed listening to the specified port number. This particular code 
+has the port number and the callback function as it's parameter, and additionaly,
+the 'listen' function can also take 'hostname' and 'backlog' as parameters. 'hostname'
+is used to specify the IP adresses the server is allowed to connect to, while 'backlog'
+is the maximum number of pending connections the OS will queue up before rejecting new
+ones. This number defaults to 511
+
+Note: The port was temporarily allocated to 7000 for development, before making it into a
+dynamically assigned port in the hosting environment. This is done using the help of an
+environment variable (Part of environment in which the process runs) using a process
+object

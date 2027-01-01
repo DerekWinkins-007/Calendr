@@ -1,0 +1,6 @@
+Explanation for models:-
+Calendr.js:
+- We start by importing the database.js module created
+- We create an instance of the database connection using the createDB() function
+- We then create a query and run it with 'db.run()'. Here, we create the deadlines table
+to store the information regarding each deadline correctly 

@@ -1,0 +1,28 @@
+Explanation for DB Configuration:
+sqlite3 is an objecct, and the 'verbose' method is used on it to be able to debug easily
+.Database(): A constructor that can be used to initialise a sqlite3 object
+
+As we are using CommonJS, we will export the DB with module.export, then equate it to the
+DB object
+
+We will then import the DB at the start of index.js, this is done to connect to the DB
+and handle read/write operations
+
+Explanation for database.js:
+- The function has 2 parameters, the directory and name, and we can assign a default 
+directory and name, and 'let dbPath' is the variable declaration, but unlike const, 
+it allows change
+
+- Then with an if-else block, we check if the directory exists, else we make it, and
+and then we make the path nevertheless
+
+- Then, using 'const db', a connection is opened from the 'dbPath' variable, and then
+the connection is stored in the 'db' variable, and without it, the connection is only
+inside createDB()
+
+- Finally, we export the file as a module for other files to use
+
+
+Note: We use mkdirSync() to ensure synchronity, meaning that the next line of creating
+the DB file isn't done till the directory is created
+

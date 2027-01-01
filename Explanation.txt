@@ -1,0 +1,18 @@
+API: Application Program Interface
+REST: Representational State Transfer - A Type of API
+
+Client: The app used to send requests
+Server: Processes the requests and sends responses
+Client-Server Communication: Done by the HTTP protocol (Hypertext Transfer Protocol)
+
+Client sends request for services via the HTTP protocol
+HTTP Methods:
+- GET - To get information from the server
+- PUT - Used to update an entry in the server (Gives specification and updated body)
+- POST - Used to make an entry
+- DELETE - Used to remove a specific entry
+
+nodemon: Shorthand for 'node monitor':- Used to make changes apply immediately without
+having to restart the dev server
+
+nodemon installation:- npm i nodemon 
